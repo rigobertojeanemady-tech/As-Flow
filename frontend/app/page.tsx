@@ -148,7 +148,7 @@ export default function Home() {
             {todos.length} tâche{todos.length > 1 ? "s" : ""}
           </span>
           <a
-            href="https://github.com/ton-username"
+            href="https://github.com/rigobertojeanemady-tech/As-Flow"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Ouvrir mon profil GitHub"
@@ -163,7 +163,7 @@ export default function Home() {
     focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-base-100
     group
   "
-  title="Lien github de l'application"
+            title="Lien github de l'application"
           >
             <svg
               xmlns="http://www.w3.org/2000/svg"
